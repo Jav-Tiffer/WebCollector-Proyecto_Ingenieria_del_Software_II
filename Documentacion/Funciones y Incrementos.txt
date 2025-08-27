@@ -1,0 +1,75 @@
+1. Cuentas:
+-- Hacer un registro de clientes/administradores
+-- Hacer un Loggin de Clientes y Administradores
+
+2. Principal:
+-- Agregar/Mostrar un acceso a cada tienda
+-- Boton Pedidos
+-- Boton para acceder perfil
+- Agregar tiendas ** EN DUDA **
+
+3. Administracion de Tiendas:
+-- Agregar productos (Descripcion, precio, inventario/stock, nombre)
+-- Editar productos
+-- Eliminar productos
+
+4. Tiendas:
+-- boton para acceder al Carrito (dedicado a su tienda)
+-- Mostrar productos con todas sus atributos
+-- Boton de agregrar al carrrito
+
+5. Carrito: *** EN DUDA **
+-- Productos añadidos
+-- Eliminar producto (del carrito)
+-- precio total
+-- boton comprar
+-- crear facturas
+
+6. Perfiles (usuario/administrador):
+-- Mostrar informacion personal (nombre completo, correo, telefono, direccion)
+-- tiendas de propiedad
+-- pedidos (que guarde las facturas)
+-- Boton para editar/actualizar perfil
+
+
+7. Pedidos:
+-- factura
+-- estado del pedido
+
+------------------------- Incrementos -------------------------------------------
+
+Incremento #1:
+- Hacer un registro de clientes/administradores
+- Hacer un Loggin de Clientes y Administradores
+- Mostrar un acceso a una tienda
+- Mostrar productos con todas sus atributos
+
+Incremento #2:
+- Agregar productos (Descripcion, precio, stock, nombre) (administracion de tienda)
+- Editar productos (administracion de tienda)
+- Eliminar productos (administracion de tienda)
+- Boton de agregrar al carrrito
+- boton para acceder al Carrito (dedicado a su tienda)
+
+
+Incremento #3:
+- Productos añadidos
+- Eliminar producto (del carrito)
+- precio total
+- boton comprar
+
+Incremento #4:
+- crear facturas
+- Boton Pedidos
+- factura
+- estado del pedido
+
+Incremento #5:
+- Mostrar informacion personal (nombre completo, correo, telefono, direccion)
+- tiendas de propiedad
+- pedidos (que guarde las facturas)
+- Boton para editar/actualizar perfil
+
+Incremento #6:
+
+Incremento #7:

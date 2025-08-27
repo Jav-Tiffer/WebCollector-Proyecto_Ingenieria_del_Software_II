@@ -1,0 +1,26 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 08-nov-2023, 0:13:21
+    Author     : jguzm
+*/
+
+/* Estilos para el contenedor de las tarjetas */
+.card-container {
+    display: flex; /* Utiliza un contenedor flexible */
+    flex-wrap: wrap; /* Permite que las tarjetas se envuelvan a la siguiente línea si no hay suficiente espacio */
+    gap: 10px; /* Espacio entre las tarjetas */
+}
+
+/* Estilos para las tarjetas individuales */
+.p-card {
+    width: 25em; /* Ancho fijo para cada tarjeta */
+    background-color: #ededed;
+    height: auto;
+    margin-top: 10px;
+    text-align: center;
+    /* Otros estilos que desees aplicar a las tarjetas */
+}

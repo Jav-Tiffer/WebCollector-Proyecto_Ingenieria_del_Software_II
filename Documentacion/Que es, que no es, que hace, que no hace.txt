@@ -1,0 +1,10 @@
+1. Que es:
+Es una pagina de e-commerce, en donde varios emprendedores pueden crear sus paginas y los clientes pueden acceder a cada una de las tiendas
+2. Que no es:
+No es una red social
+3. Que hace:
+Ayuda a emprendedores para crear sus propias tiendas en donde ellos puedan administrar
+sus propios productos y total manejo de pedidos y facturacion, ademas permite a los clientes
+acceder a cualquier cantidad de tiendas creadas en la pagina para hacer sus compras
+4. Que no hace:
+No hace envios

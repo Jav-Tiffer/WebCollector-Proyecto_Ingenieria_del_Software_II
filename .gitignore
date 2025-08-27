@@ -1,0 +1,46 @@
+# ===== IDE =====
+*.iml
+*.ipr
+*.iws
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+
+# ===== Java / Build =====
+target/
+build/
+dist/
+out/
+*.class
+*.war
+*.ear
+*.jar
+
+# ===== Logs / temporales =====
+*.log
+logs/
+*.tmp
+*.bak
+
+# ===== Credenciales / Config =====
+*.env
+*.env.*
+*.properties
+*.yml
+*.yaml
+*.secret
+*.credentials
+*.key
+*.crt
+*.pem
+
+# Configuración sensible de BD
+src/main/resources/application.properties
+src/main/resources/application.yml
+src/main/resources/META-INF/persistence.xml
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
